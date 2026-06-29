@@ -1,0 +1,582 @@
+2026-06-24 12:10:05.460 +05:30 [INF] HTTP GET / responded 302 in 138.9539 ms
+2026-06-24 12:10:05.852 +05:30 [INF] HTTP GET /Login responded 200 in 295.1167 ms
+2026-06-24 12:10:05.951 +05:30 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 304 in 6.4453 ms
+2026-06-24 12:10:05.951 +05:30 [INF] HTTP GET /app.css responded 304 in 6.4456 ms
+2026-06-24 12:10:05.951 +05:30 [INF] HTTP GET /css/site.css responded 304 in 6.4510 ms
+2026-06-24 12:10:05.973 +05:30 [INF] HTTP GET /Components/Layout/ReconnectModal.razor.js responded 304 in 0.4412 ms
+2026-06-24 12:10:05.979 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 200 in 16.7406 ms
+2026-06-24 12:10:05.984 +05:30 [INF] HTTP GET /images/idsp-logo.png responded 304 in 0.5315 ms
+2026-06-24 12:10:05.984 +05:30 [INF] HTTP GET /images/emblem.png responded 304 in 0.6753 ms
+2026-06-24 12:10:05.996 +05:30 [INF] HTTP GET /images/user.png responded 304 in 0.4135 ms
+2026-06-24 12:10:05.998 +05:30 [INF] HTTP GET /js/site.js responded 200 in 1.4565 ms
+2026-06-24 12:10:06.019 +05:30 [INF] HTTP GET /js/gis.js responded 304 in 0.5225 ms
+2026-06-24 12:10:06.371 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 9.6667 ms
+2026-06-24 12:10:06.530 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 15.7581 ms
+2026-06-24 12:10:25.508 +05:30 [INF] HTTP POST /api/login responded 302 in 539.7857 ms
+2026-06-24 12:10:26.108 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 3.8671 ms
+2026-06-24 12:10:26.255 +05:30 [INF] HTTP GET / responded 200 in 675.5645 ms
+2026-06-24 12:10:26.304 +05:30 [INF] HTTP GET /notificationHub responded 101 in 122.9910 ms
+2026-06-24 12:10:26.332 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 41.2518 ms
+2026-06-24 12:10:26.340 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 19788.5174 ms
+2026-06-24 12:10:26.564 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 12.9655 ms
+2026-06-24 12:10:26.613 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 0.8756 ms
+2026-06-24 12:10:26.717 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.6522 ms
+2026-06-24 12:10:50.664 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 6426.4477 ms
+2026-06-24 12:10:50.836 +05:30 [INF] HTTP GET /dashboard responded 200 in 24096.2772 ms
+2026-06-24 12:10:50.842 +05:30 [INF] HTTP GET /notificationHub responded 101 in 83.1946 ms
+2026-06-24 12:10:51.168 +05:30 [INF] HTTP GET /notificationHub responded 101 in 24428.3827 ms
+2026-06-24 12:10:51.175 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 24531.4517 ms
+2026-06-24 12:10:51.189 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 60.7760 ms
+2026-06-24 12:10:52.139 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 2.1040 ms
+2026-06-24 12:10:52.174 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 0.5723 ms
+2026-06-24 12:10:52.501 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.5438 ms
+2026-06-24 12:10:52.999 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 1.6578 ms
+2026-06-24 12:10:56.867 +05:30 [INF] HTTP GET /notificationHub responded 101 in 3857.8639 ms
+2026-06-24 12:21:19.593 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 26.5780 ms
+2026-06-24 12:21:19.927 +05:30 [INF] HTTP GET / responded 200 in 1576.8062 ms
+2026-06-24 12:21:19.955 +05:30 [INF] HTTP GET /notificationHub responded 101 in 251.0900 ms
+2026-06-24 12:21:20.057 +05:30 [INF] HTTP GET /js/site.js responded 304 in 10.3882 ms
+2026-06-24 12:21:20.077 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 200 in 34.6955 ms
+2026-06-24 12:21:20.431 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 10.0669 ms
+2026-06-24 12:21:20.489 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 28.6361 ms
+2026-06-24 12:21:20.806 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.3467 ms
+2026-06-24 12:21:21.083 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 1.3131 ms
+2026-06-24 12:21:21.509 +05:30 [INF] HTTP GET /dashboard responded 200 in 625.6960 ms
+2026-06-24 12:21:21.679 +05:30 [INF] HTTP GET /notificationHub responded 101 in 583.5954 ms
+2026-06-24 12:21:21.696 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 1192.2065 ms
+2026-06-24 12:21:21.719 +05:30 [INF] HTTP GET /notificationHub responded 101 in 871.3247 ms
+2026-06-24 12:21:21.738 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 25.0120 ms
+2026-06-24 12:21:21.743 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 228.1630 ms
+2026-06-24 12:21:21.746 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 0.8711 ms
+2026-06-24 12:21:21.794 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.7615 ms
+2026-06-24 12:21:22.306 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.2172 ms
+2026-06-24 12:21:24.366 +05:30 [INF] HTTP GET /notificationHub responded 101 in 2049.7887 ms
+2026-06-24 12:35:51.586 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 243.3789 ms
+2026-06-24 12:35:52.965 +05:30 [INF] HTTP GET / responded 200 in 3521.8609 ms
+2026-06-24 12:35:52.996 +05:30 [INF] HTTP GET /notificationHub responded 101 in 680.0382 ms
+2026-06-24 12:35:53.691 +05:30 [INF] HTTP GET /js/site.js responded 304 in 2.7367 ms
+2026-06-24 12:35:53.692 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 200 in 45.7079 ms
+2026-06-24 12:35:53.938 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 22.5727 ms
+2026-06-24 12:35:54.003 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 28.0415 ms
+2026-06-24 12:35:55.203 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.5377 ms
+2026-06-24 12:35:55.646 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.4000 ms
+2026-06-24 12:35:55.995 +05:30 [INF] HTTP GET /dashboard responded 200 in 584.1337 ms
+2026-06-24 12:35:55.998 +05:30 [INF] HTTP GET /notificationHub responded 101 in 342.5897 ms
+2026-06-24 12:35:56.037 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 1378.3843 ms
+2026-06-24 12:35:56.041 +05:30 [INF] HTTP GET /notificationHub responded 101 in 803.8679 ms
+2026-06-24 12:35:56.062 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 46.5344 ms
+2026-06-24 12:35:56.278 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 2.6001 ms
+2026-06-24 12:35:56.291 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 1.5401 ms
+2026-06-24 12:35:56.488 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.6767 ms
+2026-06-24 12:35:57.290 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.9143 ms
+2026-06-24 12:35:57.888 +05:30 [INF] HTTP GET /notificationHub responded 101 in 576.9824 ms
+2026-06-24 12:36:05.509 +05:30 [INF] HTTP GET /notificationHub responded 101 in 8962.1046 ms
+2026-06-24 12:36:05.525 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 9224.7515 ms
+2026-06-24 12:36:05.525 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 89.2712 ms
+2026-06-24 12:42:52.293 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 20.3477 ms
+2026-06-24 12:42:52.663 +05:30 [INF] HTTP GET / responded 200 in 1643.1275 ms
+2026-06-24 12:42:52.689 +05:30 [INF] HTTP GET /notificationHub responded 101 in 268.9565 ms
+2026-06-24 12:42:52.777 +05:30 [INF] HTTP GET /js/site.js responded 304 in 9.9318 ms
+2026-06-24 12:42:52.800 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 200 in 36.9140 ms
+2026-06-24 12:42:53.520 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 10.4738 ms
+2026-06-24 12:42:53.564 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 19.0343 ms
+2026-06-24 12:42:53.853 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.3081 ms
+2026-06-24 12:42:54.942 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.4374 ms
+2026-06-24 12:42:55.097 +05:30 [INF] HTTP GET /dashboard responded 200 in 1167.9981 ms
+2026-06-24 12:42:55.108 +05:30 [INF] HTTP GET /notificationHub responded 101 in 151.6407 ms
+2026-06-24 12:42:55.131 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 1559.5352 ms
+2026-06-24 12:42:55.138 +05:30 [INF] HTTP GET /notificationHub responded 101 in 1258.2229 ms
+2026-06-24 12:42:55.142 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 32.9629 ms
+2026-06-24 12:42:55.150 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 304 in 0.3799 ms
+2026-06-24 12:42:55.235 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 1.2519 ms
+2026-06-24 12:42:55.265 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 0.9431 ms
+2026-06-24 12:42:55.317 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 1.2460 ms
+2026-06-24 12:42:55.784 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.5301 ms
+2026-06-24 12:42:58.232 +05:30 [INF] HTTP GET /notificationHub responded 101 in 2428.4187 ms
+2026-06-24 12:53:50.472 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 21.7606 ms
+2026-06-24 12:53:50.843 +05:30 [INF] HTTP GET / responded 200 in 1109.3542 ms
+2026-06-24 12:53:50.893 +05:30 [INF] HTTP GET /notificationHub responded 101 in 318.3609 ms
+2026-06-24 12:53:51.186 +05:30 [INF] HTTP GET /js/site.js responded 200 in 147.3198 ms
+2026-06-24 12:53:51.186 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 200 in 195.4340 ms
+2026-06-24 12:53:51.664 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 33.6883 ms
+2026-06-24 12:53:51.718 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 27.6916 ms
+2026-06-24 12:53:52.233 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.2891 ms
+2026-06-24 12:53:52.534 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.2640 ms
+2026-06-24 12:53:52.741 +05:30 [INF] HTTP GET /dashboard responded 200 in 433.3550 ms
+2026-06-24 12:53:52.744 +05:30 [INF] HTTP GET /notificationHub responded 101 in 199.5563 ms
+2026-06-24 12:53:52.776 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 1050.1798 ms
+2026-06-24 12:53:52.786 +05:30 [INF] HTTP GET /notificationHub responded 101 in 530.3312 ms
+2026-06-24 12:53:52.788 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 40.2844 ms
+2026-06-24 12:53:52.796 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 304 in 0.6997 ms
+2026-06-24 12:53:52.888 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 0.6943 ms
+2026-06-24 12:53:52.895 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 0.5893 ms
+2026-06-24 12:53:52.937 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.2199 ms
+2026-06-24 12:53:53.396 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.2653 ms
+2026-06-24 12:53:55.184 +05:30 [INF] HTTP GET /notificationHub responded 101 in 1774.6732 ms
+2026-06-24 13:47:01.750 +05:30 [INF] HTTP GET / responded 302 in 256.6278 ms
+2026-06-24 13:47:03.312 +05:30 [INF] HTTP GET /Login responded 200 in 510.8581 ms
+2026-06-24 13:47:03.413 +05:30 [INF] HTTP GET /js/site.js responded 304 in 1.0994 ms
+2026-06-24 13:47:03.472 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 200 in 73.8086 ms
+2026-06-24 13:47:11.471 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 38.2038 ms
+2026-06-24 13:47:11.536 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 33.5246 ms
+2026-06-24 13:47:13.225 +05:30 [INF] HTTP POST /api/login responded 302 in 521.1962 ms
+2026-06-24 13:47:13.658 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.7538 ms
+2026-06-24 13:47:13.766 +05:30 [INF] HTTP GET / responded 200 in 529.3935 ms
+2026-06-24 13:47:13.788 +05:30 [INF] HTTP GET /notificationHub responded 101 in 80.5747 ms
+2026-06-24 13:47:13.876 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 304 in 34.6831 ms
+2026-06-24 13:47:13.933 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 152.8475 ms
+2026-06-24 13:47:13.934 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 2389.4266 ms
+2026-06-24 13:47:13.983 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 14.4773 ms
+2026-06-24 13:47:13.992 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 0.9730 ms
+2026-06-24 13:47:14.042 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.3462 ms
+2026-06-24 13:47:14.245 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.2668 ms
+2026-06-24 13:47:14.552 +05:30 [INF] HTTP GET /dashboard responded 200 in 493.3904 ms
+2026-06-24 13:47:14.555 +05:30 [INF] HTTP GET /notificationHub responded 101 in 296.6014 ms
+2026-06-24 13:47:14.562 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 564.6515 ms
+2026-06-24 13:47:14.565 +05:30 [INF] HTTP GET /notificationHub responded 101 in 501.1423 ms
+2026-06-24 13:47:14.576 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 21.6928 ms
+2026-06-24 13:47:14.683 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 1.5577 ms
+2026-06-24 13:47:14.693 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 0.9641 ms
+2026-06-24 13:47:14.757 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.5617 ms
+2026-06-24 13:47:15.254 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.7369 ms
+2026-06-24 13:47:19.332 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.6547 ms
+2026-06-24 13:47:19.348 +05:30 [INF] HTTP GET /dashboard responded 200 in 50.7578 ms
+2026-06-24 13:47:19.354 +05:30 [INF] HTTP GET /notificationHub responded 101 in 10.6004 ms
+2026-06-24 13:47:19.417 +05:30 [INF] HTTP GET /notificationHub responded 101 in 4150.0857 ms
+2026-06-24 13:47:19.417 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 4719.6201 ms
+2026-06-24 13:47:19.421 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 63.4259 ms
+2026-06-24 13:47:19.419 +05:30 [INF] HTTP GET /notificationHub responded 101 in 4647.9919 ms
+2026-06-24 13:47:19.437 +05:30 [INF] HTTP GET /app.css responded 200 in 7.6211 ms
+2026-06-24 13:47:19.437 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 200 in 7.5833 ms
+2026-06-24 13:47:19.438 +05:30 [INF] HTTP GET /css/site.css responded 200 in 8.7299 ms
+2026-06-24 13:47:19.455 +05:30 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 25.6337 ms
+2026-06-24 13:47:19.457 +05:30 [INF] HTTP GET /Components/Layout/ReconnectModal.razor.js responded 200 in 2.4888 ms
+2026-06-24 13:47:19.459 +05:30 [INF] HTTP GET /js/site.js responded 200 in 4.0376 ms
+2026-06-24 13:47:19.464 +05:30 [INF] HTTP GET /js/gis.js responded 200 in 8.5918 ms
+2026-06-24 13:47:19.464 +05:30 [INF] HTTP GET /images/user.png responded 200 in 9.2904 ms
+2026-06-24 13:47:19.489 +05:30 [INF] HTTP GET /_framework/blazor.web.js responded 200 in 34.1184 ms
+2026-06-24 13:47:19.495 +05:30 [INF] HTTP GET /images/emblem.png responded 200 in 38.7225 ms
+2026-06-24 13:47:19.508 +05:30 [INF] HTTP GET /images/idsp-logo.png responded 200 in 52.6823 ms
+2026-06-24 13:47:20.033 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 1.9165 ms
+2026-06-24 13:47:20.064 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 0.4802 ms
+2026-06-24 13:47:20.092 +05:30 [INF] HTTP GET /favicon.png responded 200 in 11.8123 ms
+2026-06-24 13:47:20.171 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.3507 ms
+2026-06-24 13:47:21.447 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.2264 ms
+2026-06-24 13:48:08.676 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 6.8384 ms
+2026-06-24 13:48:08.742 +05:30 [INF] HTTP GET /reconstruct-register responded 200 in 563.3599 ms
+2026-06-24 13:48:08.786 +05:30 [INF] HTTP GET /notificationHub responded 101 in 75.1944 ms
+2026-06-24 13:48:08.842 +05:30 [INF] HTTP GET /notificationHub responded 101 in 47492.7776 ms
+2026-06-24 13:48:08.851 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 25.5372 ms
+2026-06-24 13:48:08.883 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 48802.6544 ms
+2026-06-24 13:48:09.392 +05:30 [INF] HTTP GET /app.css responded 200 in 173.7209 ms
+2026-06-24 13:48:09.393 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 200 in 174.1911 ms
+2026-06-24 13:48:09.394 +05:30 [INF] HTTP GET /Components/Layout/ReconnectModal.razor.js responded 200 in 174.2939 ms
+2026-06-24 13:48:09.393 +05:30 [INF] HTTP GET /js/site.js responded 200 in 99.9847 ms
+2026-06-24 13:48:09.393 +05:30 [INF] HTTP GET /js/gis.js responded 200 in 56.8700 ms
+2026-06-24 13:48:09.393 +05:30 [INF] HTTP GET /images/user.png responded 200 in 135.9218 ms
+2026-06-24 13:48:09.454 +05:30 [INF] HTTP GET /css/site.css responded 200 in 235.3783 ms
+2026-06-24 13:48:09.464 +05:30 [INF] HTTP GET /_framework/blazor.web.js responded 200 in 164.2952 ms
+2026-06-24 13:48:09.466 +05:30 [INF] HTTP GET /images/emblem.png responded 200 in 209.7075 ms
+2026-06-24 13:48:09.487 +05:30 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 268.3982 ms
+2026-06-24 13:48:09.493 +05:30 [INF] HTTP GET /images/idsp-logo.png responded 200 in 235.1724 ms
+2026-06-24 13:48:10.013 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 4.2987 ms
+2026-06-24 13:48:10.074 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 1.4999 ms
+2026-06-24 13:48:10.110 +05:30 [INF] HTTP GET /favicon.png responded 200 in 24.5904 ms
+2026-06-24 13:48:10.301 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.1490 ms
+2026-06-24 13:48:25.887 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 4.1303 ms
+2026-06-24 13:48:25.939 +05:30 [INF] HTTP GET /reconstruct-register responded 200 in 324.2799 ms
+2026-06-24 13:48:25.943 +05:30 [INF] HTTP GET /notificationHub responded 101 in 30.0648 ms
+2026-06-24 13:48:25.998 +05:30 [INF] HTTP GET /notificationHub responded 101 in 15685.7447 ms
+2026-06-24 13:48:26.009 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 18.1868 ms
+2026-06-24 13:48:26.031 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 15916.2003 ms
+2026-06-24 13:48:26.352 +05:30 [INF] HTTP GET /images/user.png responded 200 in 73.0186 ms
+2026-06-24 13:48:26.362 +05:30 [INF] HTTP GET /app.css responded 200 in 85.1576 ms
+2026-06-24 13:48:26.362 +05:30 [INF] HTTP GET /Components/Layout/ReconnectModal.razor.js responded 200 in 83.2948 ms
+2026-06-24 13:48:26.363 +05:30 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 87.0289 ms
+2026-06-24 13:48:26.364 +05:30 [INF] HTTP GET /js/gis.js responded 200 in 84.4679 ms
+2026-06-24 13:48:26.364 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 200 in 87.3990 ms
+2026-06-24 13:48:26.364 +05:30 [INF] HTTP GET /images/emblem.png responded 200 in 85.2555 ms
+2026-06-24 13:48:26.365 +05:30 [INF] HTTP GET /css/site.css responded 200 in 88.3804 ms
+2026-06-24 13:48:26.386 +05:30 [INF] HTTP GET /js/site.js responded 200 in 107.2705 ms
+2026-06-24 13:48:26.389 +05:30 [INF] HTTP GET /images/idsp-logo.png responded 200 in 109.7660 ms
+2026-06-24 13:48:26.389 +05:30 [INF] HTTP GET /_framework/blazor.web.js responded 200 in 110.1841 ms
+2026-06-24 13:48:26.744 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 1.9571 ms
+2026-06-24 13:48:26.781 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 1.8834 ms
+2026-06-24 13:48:26.802 +05:30 [INF] HTTP GET /favicon.png responded 200 in 8.5377 ms
+2026-06-24 13:48:26.987 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.2235 ms
+2026-06-24 13:49:26.901 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 34.9770 ms
+2026-06-24 13:49:26.962 +05:30 [INF] HTTP GET /reconstruct-register responded 200 in 396.5474 ms
+2026-06-24 13:49:27.010 +05:30 [INF] HTTP GET /notificationHub responded 101 in 76.8700 ms
+2026-06-24 13:49:27.066 +05:30 [INF] HTTP GET /notificationHub responded 101 in 60066.8141 ms
+2026-06-24 13:49:27.078 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 27.1331 ms
+2026-06-24 13:49:27.100 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 60291.7204 ms
+2026-06-24 13:49:27.470 +05:30 [INF] HTTP GET /app.css responded 200 in 82.7559 ms
+2026-06-24 13:49:27.470 +05:30 [INF] HTTP GET /Components/Layout/ReconnectModal.razor.js responded 200 in 79.7768 ms
+2026-06-24 13:49:27.515 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 200 in 127.7117 ms
+2026-06-24 13:49:27.518 +05:30 [INF] HTTP GET /js/gis.js responded 200 in 78.2114 ms
+2026-06-24 13:49:27.518 +05:30 [INF] HTTP GET /js/site.js responded 200 in 127.4297 ms
+2026-06-24 13:49:27.519 +05:30 [INF] HTTP GET /images/user.png responded 200 in 126.5646 ms
+2026-06-24 13:49:27.533 +05:30 [INF] HTTP GET /css/site.css responded 200 in 146.1062 ms
+2026-06-24 13:49:27.555 +05:30 [INF] HTTP GET /_framework/blazor.web.js responded 200 in 114.9911 ms
+2026-06-24 13:49:27.556 +05:30 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 169.3267 ms
+2026-06-24 13:49:27.556 +05:30 [INF] HTTP GET /images/emblem.png responded 200 in 165.7913 ms
+2026-06-24 13:49:27.562 +05:30 [INF] HTTP GET /images/idsp-logo.png responded 200 in 171.6075 ms
+2026-06-24 13:49:27.970 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 2.9692 ms
+2026-06-24 13:49:28.003 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 1.8282 ms
+2026-06-24 13:49:28.027 +05:30 [INF] HTTP GET /favicon.png responded 200 in 11.4786 ms
+2026-06-24 13:49:28.198 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 2.6664 ms
+2026-06-24 13:51:02.334 +05:30 [INF] HTTP GET /images/infographics/gis2.png responded 304 in 7.6791 ms
+2026-06-24 13:51:02.496 +05:30 [INF] HTTP GET /data/BMC-Boundary.json responded 304 in 0.6588 ms
+2026-06-24 13:54:25.451 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 14.5057 ms
+2026-06-24 13:55:36.490 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 47.2034 ms
+2026-06-24 13:55:36.875 +05:30 [INF] HTTP GET / responded 200 in 1142.2574 ms
+2026-06-24 13:55:36.906 +05:30 [INF] HTTP GET /notificationHub responded 101 in 242.0713 ms
+2026-06-24 13:55:36.950 +05:30 [INF] HTTP GET /css/site.css responded 304 in 6.8360 ms
+2026-06-24 13:55:36.950 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 304 in 4.6737 ms
+2026-06-24 13:55:36.969 +05:30 [INF] HTTP GET /js/site.js responded 304 in 0.6314 ms
+2026-06-24 13:55:37.361 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 8.2654 ms
+2026-06-24 13:55:37.407 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 19.0872 ms
+2026-06-24 13:55:37.713 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 3.9123 ms
+2026-06-24 13:55:37.950 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.3879 ms
+2026-06-24 13:55:38.254 +05:30 [INF] HTTP GET /dashboard responded 200 in 504.0381 ms
+2026-06-24 13:55:38.263 +05:30 [INF] HTTP GET /notificationHub responded 101 in 300.4828 ms
+2026-06-24 13:55:38.292 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 879.6148 ms
+2026-06-24 13:55:38.343 +05:30 [INF] HTTP GET /notificationHub responded 101 in 618.1304 ms
+2026-06-24 13:55:38.345 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 68.2658 ms
+2026-06-24 13:55:38.382 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 0.9205 ms
+2026-06-24 13:55:38.394 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 0.7257 ms
+2026-06-24 13:55:38.435 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.2622 ms
+2026-06-24 13:55:38.852 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.2818 ms
+2026-06-24 13:55:42.733 +05:30 [INF] HTTP GET /notificationHub responded 101 in 3856.3591 ms
+2026-06-24 13:56:06.982 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 5.2685 ms
+2026-06-24 13:56:07.027 +05:30 [INF] HTTP GET /reconstruct-register responded 200 in 364.6646 ms
+2026-06-24 13:56:07.032 +05:30 [INF] HTTP GET /notificationHub responded 101 in 22.9197 ms
+2026-06-24 13:56:07.098 +05:30 [INF] HTTP GET /notificationHub responded 101 in 28636.0883 ms
+2026-06-24 13:56:07.103 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 27.6935 ms
+2026-06-24 13:56:07.145 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 28747.0509 ms
+2026-06-24 13:56:07.416 +05:30 [INF] HTTP GET /images/user.png responded 200 in 83.0056 ms
+2026-06-24 13:56:07.416 +05:30 [INF] HTTP GET /Components/Layout/ReconnectModal.razor.js responded 200 in 82.9814 ms
+2026-06-24 13:56:07.419 +05:30 [INF] HTTP GET /js/gis.js responded 200 in 85.4737 ms
+2026-06-24 13:56:07.418 +05:30 [INF] HTTP GET /js/site.js responded 200 in 84.7941 ms
+2026-06-24 13:56:07.416 +05:30 [INF] HTTP GET /app.css responded 200 in 91.0973 ms
+2026-06-24 13:56:07.438 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 200 in 106.8430 ms
+2026-06-24 13:56:07.437 +05:30 [INF] HTTP GET /css/site.css responded 200 in 107.0632 ms
+2026-06-24 13:56:07.442 +05:30 [INF] HTTP GET /images/emblem.png responded 200 in 108.9007 ms
+2026-06-24 13:56:07.443 +05:30 [INF] HTTP GET /_framework/blazor.web.js responded 200 in 109.3903 ms
+2026-06-24 13:56:07.444 +05:30 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 119.6098 ms
+2026-06-24 13:56:07.447 +05:30 [INF] HTTP GET /images/idsp-logo.png responded 200 in 114.2790 ms
+2026-06-24 13:56:08.062 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 1.2296 ms
+2026-06-24 13:56:08.092 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 1.0995 ms
+2026-06-24 13:56:08.106 +05:30 [INF] HTTP GET /favicon.png responded 200 in 12.7700 ms
+2026-06-24 13:56:08.225 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.2939 ms
+2026-06-24 13:56:10.544 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.3356 ms
+2026-06-24 13:56:10.556 +05:30 [INF] HTTP GET /reconstruct-register responded 200 in 40.4388 ms
+2026-06-24 13:56:10.561 +05:30 [INF] HTTP GET /notificationHub responded 101 in 8.1779 ms
+2026-06-24 13:56:10.566 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 2449.8253 ms
+2026-06-24 13:56:10.569 +05:30 [INF] HTTP GET /notificationHub responded 101 in 2330.9131 ms
+2026-06-24 13:56:10.569 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 6.1364 ms
+2026-06-24 13:56:10.598 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 0.4841 ms
+2026-06-24 13:56:10.611 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 0.5445 ms
+2026-06-24 13:56:10.651 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.2888 ms
+2026-06-24 13:56:21.818 +05:30 [INF] HTTP GET /reconstruct-register responded 200 in 1247.6571 ms
+2026-06-24 13:56:22.030 +05:30 [INF] HTTP GET /app.css responded 200 in 39.3284 ms
+2026-06-24 13:56:22.030 +05:30 [INF] HTTP GET /js/site.js responded 200 in 40.0723 ms
+2026-06-24 13:56:22.029 +05:30 [INF] HTTP GET /Components/Layout/ReconnectModal.razor.js responded 200 in 39.3494 ms
+2026-06-24 13:56:22.031 +05:30 [INF] HTTP GET /images/user.png responded 200 in 40.7947 ms
+2026-06-24 13:56:22.031 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 200 in 41.1230 ms
+2026-06-24 13:56:22.142 +05:30 [INF] HTTP GET /js/gis.js responded 200 in 6.7102 ms
+2026-06-24 13:56:22.154 +05:30 [INF] HTTP GET /css/site.css responded 200 in 164.6379 ms
+2026-06-24 13:56:22.160 +05:30 [INF] HTTP GET /_framework/blazor.web.js responded 200 in 169.7265 ms
+2026-06-24 13:56:22.160 +05:30 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 170.2340 ms
+2026-06-24 13:56:22.160 +05:30 [INF] HTTP GET /images/emblem.png responded 200 in 169.9427 ms
+2026-06-24 13:56:22.165 +05:30 [INF] HTTP GET /images/idsp-logo.png responded 200 in 175.1402 ms
+2026-06-24 13:56:22.836 +05:30 [INF] HTTP GET /favicon.png responded 200 in 21.7851 ms
+2026-06-24 13:56:22.840 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 22.9478 ms
+2026-06-24 13:56:22.942 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 55.6764 ms
+2026-06-24 13:58:31.030 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 21.6814 ms
+2026-06-24 13:58:31.344 +05:30 [INF] HTTP GET / responded 200 in 991.4396 ms
+2026-06-24 13:58:31.373 +05:30 [INF] HTTP GET /notificationHub responded 101 in 228.9574 ms
+2026-06-24 13:58:31.465 +05:30 [INF] HTTP GET /css/site.css responded 304 in 33.7822 ms
+2026-06-24 13:58:31.478 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 200 in 47.4490 ms
+2026-06-24 13:58:31.651 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 7.1201 ms
+2026-06-24 13:58:31.703 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 20.7088 ms
+2026-06-24 13:58:32.025 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.3208 ms
+2026-06-24 13:58:32.270 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.8147 ms
+2026-06-24 13:58:32.384 +05:30 [INF] HTTP GET /dashboard responded 200 in 317.6307 ms
+2026-06-24 13:58:32.419 +05:30 [INF] HTTP GET /notificationHub responded 101 in 134.5942 ms
+2026-06-24 13:58:32.456 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 304 in 0.5107 ms
+2026-06-24 13:58:32.462 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 742.0769 ms
+2026-06-24 13:58:32.475 +05:30 [INF] HTTP GET /notificationHub responded 101 in 435.3360 ms
+2026-06-24 13:58:32.481 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 86.3606 ms
+2026-06-24 13:58:32.506 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 1.6725 ms
+2026-06-24 13:58:32.512 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 0.6945 ms
+2026-06-24 13:58:32.576 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.3212 ms
+2026-06-24 13:58:33.050 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.3642 ms
+2026-06-24 13:58:34.862 +05:30 [INF] HTTP GET /notificationHub responded 101 in 1779.9317 ms
+2026-06-24 13:58:41.648 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.5839 ms
+2026-06-24 14:05:22.342 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 19.5580 ms
+2026-06-24 14:05:22.670 +05:30 [INF] HTTP GET / responded 200 in 1012.7111 ms
+2026-06-24 14:05:22.700 +05:30 [INF] HTTP GET /notificationHub responded 101 in 244.5237 ms
+2026-06-24 14:05:22.812 +05:30 [INF] HTTP GET /css/site.css responded 304 in 59.9104 ms
+2026-06-24 14:05:22.812 +05:30 [INF] HTTP GET /js/site.js responded 304 in 19.8791 ms
+2026-06-24 14:05:22.838 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 200 in 83.7580 ms
+2026-06-24 14:05:23.204 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 6.2045 ms
+2026-06-24 14:05:23.247 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 22.5340 ms
+2026-06-24 14:05:23.556 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.3442 ms
+2026-06-24 14:05:23.783 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.3881 ms
+2026-06-24 14:05:23.903 +05:30 [INF] HTTP GET /dashboard responded 200 in 306.4967 ms
+2026-06-24 14:05:23.922 +05:30 [INF] HTTP GET /notificationHub responded 101 in 126.7368 ms
+2026-06-24 14:05:23.929 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 665.5176 ms
+2026-06-24 14:05:23.940 +05:30 [INF] HTTP GET /notificationHub responded 101 in 373.1101 ms
+2026-06-24 14:05:23.947 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 38.4336 ms
+2026-06-24 14:05:23.949 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 304 in 0.4070 ms
+2026-06-24 14:05:24.063 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 1.0651 ms
+2026-06-24 14:05:24.075 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 0.9184 ms
+2026-06-24 14:05:24.122 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.3712 ms
+2026-06-24 14:05:24.571 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.8488 ms
+2026-06-24 14:05:33.617 +05:30 [INF] HTTP GET /notificationHub responded 101 in 9021.8491 ms
+2026-06-24 14:05:33.793 +05:30 [INF] HTTP GET /images/infographics/pe.jpg responded 200 in 6.7287 ms
+2026-06-24 14:05:34.811 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.6674 ms
+2026-06-24 14:05:41.846 +05:30 [INF] HTTP GET /notificationHub responded 101 in 7018.6539 ms
+2026-06-24 14:05:43.919 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 8.9363 ms
+2026-06-24 14:05:56.010 +05:30 [INF] HTTP GET /dashboard responded 302 in 113.4059 ms
+2026-06-24 14:05:56.250 +05:30 [INF] HTTP GET /Login responded 200 in 197.0152 ms
+2026-06-24 14:05:56.369 +05:30 [INF] HTTP GET /css/site.css responded 304 in 4.8076 ms
+2026-06-24 14:05:56.374 +05:30 [INF] HTTP GET /js/site.js responded 304 in 1.0294 ms
+2026-06-24 14:05:56.379 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 200 in 14.9990 ms
+2026-06-24 14:05:56.633 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 2.8628 ms
+2026-06-24 14:05:56.690 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 16.5836 ms
+2026-06-24 14:06:00.278 +05:30 [INF] HTTP POST /api/login responded 302 in 446.5977 ms
+2026-06-24 14:06:00.519 +05:30 [INF] HTTP GET /dashboard responded 200 in 227.7636 ms
+2026-06-24 14:06:00.530 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 5.4934 ms
+2026-06-24 14:06:00.534 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 3800.7755 ms
+2026-06-24 14:06:00.551 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 304 in 0.9228 ms
+2026-06-24 14:06:00.569 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 0.6966 ms
+2026-06-24 14:06:00.652 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 1.5516 ms
+2026-06-24 14:06:01.160 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.2159 ms
+2026-06-24 14:06:13.088 +05:30 [INF] HTTP GET /notificationHub responded 101 in 11914.7491 ms
+2026-06-24 14:06:13.174 +05:30 [INF] HTTP GET /images/infographics/pe.jpg responded 200 in 5.6909 ms
+2026-06-24 14:07:39.221 +05:30 [INF] HTTP GET /notificationHub responded 101 in 115271.4258 ms
+2026-06-24 14:22:40.022 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 103.3153 ms
+2026-06-24 14:22:40.022 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 102.0485 ms
+2026-06-24 14:22:40.154 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 18.2239 ms
+2026-06-24 14:22:41.376 +05:30 [INF] HTTP GET / responded 302 in 21.9949 ms
+2026-06-24 14:22:41.730 +05:30 [INF] HTTP GET /Login responded 200 in 274.1722 ms
+2026-06-24 14:22:41.732 +05:30 [INF] HTTP GET /patiententry responded 200 in 967.9213 ms
+2026-06-24 14:22:41.751 +05:30 [INF] HTTP GET /patiententry responded 200 in 986.9844 ms
+2026-06-24 14:22:41.807 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 22.5743 ms
+2026-06-24 14:22:41.858 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 1728.1413 ms
+2026-06-24 14:22:41.858 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 1728.1383 ms
+2026-06-24 14:22:41.858 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 1682.2427 ms
+2026-06-24 14:22:41.976 +05:30 [INF] HTTP GET /patiententry responded 200 in 1212.6255 ms
+2026-06-24 14:22:42.009 +05:30 [INF] HTTP GET /css/site.css responded 304 in 12.4347 ms
+2026-06-24 14:22:42.009 +05:30 [INF] HTTP GET /js/site.js responded 304 in 9.0705 ms
+2026-06-24 14:22:42.027 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 200 in 30.1483 ms
+2026-06-24 14:22:42.115 +05:30 [INF] HTTP GET /css/site.css responded 304 in 0.5274 ms
+2026-06-24 14:22:42.118 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 200 in 1.3504 ms
+2026-06-24 14:22:42.123 +05:30 [INF] HTTP GET /js/site.js responded 304 in 0.5862 ms
+2026-06-24 14:22:42.519 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 5.4369 ms
+2026-06-24 14:22:42.536 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 0.6889 ms
+2026-06-24 14:22:42.569 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 0.3807 ms
+2026-06-24 14:22:42.627 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 0.7592 ms
+2026-06-24 14:22:45.557 +05:30 [INF] HTTP POST /api/login responded 302 in 206.5988 ms
+2026-06-24 14:22:45.852 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.5967 ms
+2026-06-24 14:22:45.974 +05:30 [INF] HTTP GET / responded 200 in 405.7334 ms
+2026-06-24 14:22:46.001 +05:30 [INF] HTTP GET /notificationHub responded 101 in 96.1994 ms
+2026-06-24 14:22:46.006 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 19.0440 ms
+2026-06-24 14:22:46.010 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 3423.1645 ms
+2026-06-24 14:22:46.038 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 304 in 1.0917 ms
+2026-06-24 14:22:46.052 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 0.6584 ms
+2026-06-24 14:22:46.090 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 0.7829 ms
+2026-06-24 14:22:46.210 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.3191 ms
+2026-06-24 14:22:46.374 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.4315 ms
+2026-06-24 14:22:46.435 +05:30 [INF] HTTP GET /dashboard responded 200 in 233.0592 ms
+2026-06-24 14:22:46.440 +05:30 [INF] HTTP GET /notificationHub responded 101 in 53.7049 ms
+2026-06-24 14:22:46.447 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 345.8902 ms
+2026-06-24 14:22:46.447 +05:30 [INF] HTTP GET /notificationHub responded 101 in 224.0645 ms
+2026-06-24 14:22:46.470 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 27.0244 ms
+2026-06-24 14:22:46.544 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 1.6087 ms
+2026-06-24 14:22:46.557 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 0.8002 ms
+2026-06-24 14:22:46.598 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.3284 ms
+2026-06-24 14:22:47.223 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.5156 ms
+2026-06-24 14:22:47.969 +05:30 [INF] HTTP GET /notificationHub responded 101 in 713.2299 ms
+2026-06-24 14:23:22.198 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 10.2250 ms
+2026-06-24 14:23:25.735 +05:30 [INF] HTTP GET /notificationHub responded 101 in 3510.9364 ms
+2026-06-24 14:33:52.577 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 669902.3638 ms
+2026-06-24 14:37:43.466 +05:30 [INF] HTTP GET /patiententry responded 200 in 461.2376 ms
+2026-06-24 14:37:43.756 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 14.5022 ms
+2026-06-24 14:39:24.947 +05:30 [INF] Start processing HTTP request GET https://nominatim.openstreetmap.org/search?*
+2026-06-24 14:39:24.960 +05:30 [INF] Sending HTTP request GET https://nominatim.openstreetmap.org/search?*
+2026-06-24 14:39:26.579 +05:30 [INF] Received HTTP response headers after 1610.8041ms - 200
+2026-06-24 14:39:26.587 +05:30 [INF] End processing HTTP request after 1657.5594ms - 200
+2026-06-24 14:39:26.606 +05:30 [WRN] No geocoding result found for address: Flat 23, Z1 Apartments, Patia, Bhubaneswar, Khordha, Odisha, 751024, India
+2026-06-24 14:39:26.616 +05:30 [INF] Start processing HTTP request GET https://nominatim.openstreetmap.org/search?*
+2026-06-24 14:39:26.618 +05:30 [INF] Sending HTTP request GET https://nominatim.openstreetmap.org/search?*
+2026-06-24 14:39:27.519 +05:30 [INF] Received HTTP response headers after 899.7904ms - 200
+2026-06-24 14:39:27.523 +05:30 [INF] End processing HTTP request after 914.1388ms - 200
+2026-06-24 14:39:27.525 +05:30 [WRN] No geocoding result found for address: Flat 23, Z1 Apartments, Patia, Bhubaneswar, Odisha, 751024, India
+2026-06-24 14:39:27.531 +05:30 [INF] Start processing HTTP request GET https://nominatim.openstreetmap.org/search?*
+2026-06-24 14:39:27.534 +05:30 [INF] Sending HTTP request GET https://nominatim.openstreetmap.org/search?*
+2026-06-24 14:39:29.250 +05:30 [INF] Received HTTP response headers after 1714.8217ms - 200
+2026-06-24 14:39:29.254 +05:30 [INF] End processing HTTP request after 1722.571ms - 200
+2026-06-24 14:39:29.256 +05:30 [WRN] No geocoding result found for address: Flat 23, Z1 Apartments, Patia, Bhubaneswar, Odisha, India
+2026-06-24 14:39:29.257 +05:30 [INF] Start processing HTTP request GET https://nominatim.openstreetmap.org/search?*
+2026-06-24 14:39:29.258 +05:30 [INF] Sending HTTP request GET https://nominatim.openstreetmap.org/search?*
+2026-06-24 14:39:29.978 +05:30 [INF] Received HTTP response headers after 718.529ms - 200
+2026-06-24 14:39:29.983 +05:30 [INF] End processing HTTP request after 725.64ms - 200
+2026-06-24 14:39:29.991 +05:30 [INF] Geocoding selected. Address: Patia, Bhubaneswar, Odisha, 751024, India, DisplayName: Patia, North Zone, Bhubaneswar Municipal Corporation, Bhubaneswar (M.Corp.), Khordha, Odisha, 751024, India, Lat: 20.3604502, Lon: 85.8247661
+2026-06-24 14:42:51.158 +05:30 [INF] Start processing HTTP request GET https://nominatim.openstreetmap.org/search?*
+2026-06-24 14:42:51.172 +05:30 [INF] Sending HTTP request GET https://nominatim.openstreetmap.org/search?*
+2026-06-24 14:42:53.458 +05:30 [INF] Received HTTP response headers after 2283.827ms - 200
+2026-06-24 14:42:53.468 +05:30 [INF] End processing HTTP request after 2311.5183ms - 200
+2026-06-24 14:42:53.473 +05:30 [WRN] No geocoding result found for address: House No. 22,Infocity Avenue, KIIT University Site No. 1, Patia, Bhubaneswar, Khordha, Odisha, 751024, India
+2026-06-24 14:42:53.479 +05:30 [INF] Start processing HTTP request GET https://nominatim.openstreetmap.org/search?*
+2026-06-24 14:42:53.482 +05:30 [INF] Sending HTTP request GET https://nominatim.openstreetmap.org/search?*
+2026-06-24 14:42:54.534 +05:30 [INF] Received HTTP response headers after 1050.5856ms - 200
+2026-06-24 14:42:54.555 +05:30 [INF] End processing HTTP request after 1076.2602ms - 200
+2026-06-24 14:42:54.564 +05:30 [WRN] No geocoding result found for address: House No. 22,Infocity Avenue, KIIT University Site No. 1, Patia, Bhubaneswar, Odisha, 751024, India
+2026-06-24 14:42:54.568 +05:30 [INF] Start processing HTTP request GET https://nominatim.openstreetmap.org/search?*
+2026-06-24 14:42:54.570 +05:30 [INF] Sending HTTP request GET https://nominatim.openstreetmap.org/search?*
+2026-06-24 14:42:55.113 +05:30 [INF] Received HTTP response headers after 542.1963ms - 200
+2026-06-24 14:42:55.120 +05:30 [INF] End processing HTTP request after 551.4404ms - 200
+2026-06-24 14:42:55.121 +05:30 [WRN] No geocoding result found for address: House No. 22,Infocity Avenue, KIIT University Site No. 1, Patia, Bhubaneswar, Odisha, India
+2026-06-24 14:42:55.122 +05:30 [INF] Start processing HTTP request GET https://nominatim.openstreetmap.org/search?*
+2026-06-24 14:42:55.123 +05:30 [INF] Sending HTTP request GET https://nominatim.openstreetmap.org/search?*
+2026-06-24 14:42:55.324 +05:30 [INF] Received HTTP response headers after 199.7968ms - 200
+2026-06-24 14:42:55.330 +05:30 [INF] End processing HTTP request after 207.7187ms - 200
+2026-06-24 14:42:55.338 +05:30 [INF] Geocoding selected. Address: Patia, Bhubaneswar, Odisha, 751024, India, DisplayName: Patia, North Zone, Bhubaneswar Municipal Corporation, Bhubaneswar (M.Corp.), Khordha, Odisha, 751024, India, Lat: 20.3604502, Lon: 85.8247661
+2026-06-24 14:52:18.193 +05:30 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-06-24 14:59:52.413 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+Microsoft.AspNetCore.Antiforgery.AntiforgeryValidationException: The provided antiforgery token was meant for a different claims-based user than the current user.
+   at Microsoft.AspNetCore.Antiforgery.DefaultAntiforgery.ValidateTokens(HttpContext httpContext, AntiforgeryTokenSet antiforgeryTokenSet)
+   at Microsoft.AspNetCore.Antiforgery.DefaultAntiforgery.ValidateRequestAsync(HttpContext httpContext)
+   at Program.<>c.<<<Main>$>b__0_7>d.MoveNext() in C:\Users\Prameela\Desktop\Project\20-06-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Presentation\Program.cs:line 308
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Program.<>c.<<<Main>$>b__0_5>d.MoveNext() in C:\Users\Prameela\Desktop\Project\20-06-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Presentation\Program.cs:line 221
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-06-24 15:00:13.353 +05:30 [INF] HTTP GET /notificationHub responded 101 in 2246738.3901 ms
+2026-06-24 15:00:13.584 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+Microsoft.AspNetCore.Antiforgery.AntiforgeryValidationException: The provided antiforgery token was meant for a different claims-based user than the current user.
+   at Microsoft.AspNetCore.Antiforgery.DefaultAntiforgery.ValidateTokens(HttpContext httpContext, AntiforgeryTokenSet antiforgeryTokenSet)
+   at Microsoft.AspNetCore.Antiforgery.DefaultAntiforgery.ValidateRequestAsync(HttpContext httpContext)
+   at Program.<>c.<<<Main>$>b__0_7>d.MoveNext() in C:\Users\Prameela\Desktop\Project\20-06-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Presentation\Program.cs:line 308
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Program.<>c.<<<Main>$>b__0_5>d.MoveNext() in C:\Users\Prameela\Desktop\Project\20-06-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Presentation\Program.cs:line 221
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-06-24 15:00:16.548 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 5.0285 ms
+2026-06-24 15:00:16.553 +05:30 [ERR] HTTP POST /Logout responded 500 in 25453.3037 ms
+2026-06-24 15:00:16.560 +05:30 [ERR] HTTP POST /Logout responded 500 in 3201.9944 ms
+2026-06-24 15:00:16.609 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 13.1540 ms
+2026-06-24 15:00:16.635 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 1352845.7364 ms
+2026-06-24 15:00:17.071 +05:30 [INF] HTTP GET /favicon.ico responded 404 in 167.1042 ms
+2026-06-24 15:00:37.106 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+Microsoft.AspNetCore.Antiforgery.AntiforgeryValidationException: The provided antiforgery token was meant for a different claims-based user than the current user.
+   at Microsoft.AspNetCore.Antiforgery.DefaultAntiforgery.ValidateTokens(HttpContext httpContext, AntiforgeryTokenSet antiforgeryTokenSet)
+   at Microsoft.AspNetCore.Antiforgery.DefaultAntiforgery.ValidateRequestAsync(HttpContext httpContext)
+   at Program.<>c.<<<Main>$>b__0_7>d.MoveNext() in C:\Users\Prameela\Desktop\Project\20-06-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Presentation\Program.cs:line 308
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Program.<>c.<<<Main>$>b__0_5>d.MoveNext() in C:\Users\Prameela\Desktop\Project\20-06-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Presentation\Program.cs:line 221
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-06-24 15:01:32.598 +05:30 [INF] HTTP GET /notificationHub responded 101 in 76021.4914 ms
+2026-06-24 15:01:32.623 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 33.6698 ms
+2026-06-24 15:01:32.625 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 2326052.5479 ms
+2026-06-24 15:01:32.669 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 0.8756 ms
+2026-06-24 15:01:32.698 +05:30 [ERR] HTTP POST /Logout responded 500 in 55774.1174 ms
+2026-06-24 15:01:32.849 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 50.1846 ms
+2026-06-24 15:01:33.100 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+Microsoft.AspNetCore.Antiforgery.AntiforgeryValidationException: The provided antiforgery token was meant for a different claims-based user than the current user.
+   at Microsoft.AspNetCore.Antiforgery.DefaultAntiforgery.ValidateTokens(HttpContext httpContext, AntiforgeryTokenSet antiforgeryTokenSet)
+   at Microsoft.AspNetCore.Antiforgery.DefaultAntiforgery.ValidateRequestAsync(HttpContext httpContext)
+   at Program.<>c.<<<Main>$>b__0_7>d.MoveNext() in C:\Users\Prameela\Desktop\Project\20-06-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Presentation\Program.cs:line 308
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Program.<>c.<<<Main>$>b__0_5>d.MoveNext() in C:\Users\Prameela\Desktop\Project\20-06-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Presentation\Program.cs:line 221
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-06-24 15:01:35.604 +05:30 [ERR] HTTP POST /Logout responded 500 in 2905.9262 ms
+2026-06-24 15:01:35.791 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 216.1712 ms
+2026-06-24 15:01:35.802 +05:30 [INF] HTTP GET /notificationHub responded 101 in 195.9937 ms
+2026-06-24 15:01:35.841 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 85.7710 ms
+2026-06-24 15:01:36.581 +05:30 [INF] HTTP GET /favicon.ico responded 404 in 57.1478 ms
+2026-06-24 15:02:16.023 +05:30 [INF] HTTP GET / responded 302 in 197.4445 ms
+2026-06-24 15:02:16.602 +05:30 [INF] HTTP GET /Login responded 200 in 435.6670 ms
+2026-06-24 15:02:16.787 +05:30 [INF] HTTP GET /css/site.css responded 304 in 8.6552 ms
+2026-06-24 15:02:16.787 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 304 in 8.6555 ms
+2026-06-24 15:02:16.819 +05:30 [INF] HTTP GET /js/site.js responded 304 in 0.5617 ms
+2026-06-24 15:02:17.269 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 17.6297 ms
+2026-06-24 15:02:17.454 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 18.5353 ms
+2026-06-24 15:02:22.795 +05:30 [INF] HTTP POST /api/login responded 302 in 455.9236 ms
+2026-06-24 15:02:23.234 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 1.0779 ms
+2026-06-24 15:02:23.336 +05:30 [INF] HTTP GET / responded 200 in 525.8407 ms
+2026-06-24 15:02:23.365 +05:30 [INF] HTTP GET /notificationHub responded 101 in 81.6070 ms
+2026-06-24 15:02:23.398 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 5921.0781 ms
+2026-06-24 15:02:23.400 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 43.7508 ms
+2026-06-24 15:02:23.471 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 12.0004 ms
+2026-06-24 15:02:23.502 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 1.6116 ms
+2026-06-24 15:02:23.575 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.3067 ms
+2026-06-24 15:02:23.814 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.3057 ms
+2026-06-24 15:02:23.952 +05:30 [INF] HTTP GET /dashboard responded 200 in 369.3782 ms
+2026-06-24 15:02:23.961 +05:30 [INF] HTTP GET /notificationHub responded 101 in 133.2690 ms
+2026-06-24 15:02:23.961 +05:30 [INF] HTTP GET /notificationHub responded 101 in 358.8014 ms
+2026-06-24 15:02:23.961 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 453.0786 ms
+2026-06-24 15:02:24.042 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 88.2706 ms
+2026-06-24 15:02:24.079 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 1.2644 ms
+2026-06-24 15:02:24.088 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 1.1368 ms
+2026-06-24 15:02:24.131 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.6254 ms
+2026-06-24 15:02:24.590 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.4963 ms
+2026-06-24 15:02:28.892 +05:30 [INF] HTTP POST /Logout responded 302 in 16.1344 ms
+2026-06-24 15:02:28.922 +05:30 [INF] HTTP GET /Login responded 200 in 9.2077 ms
+2026-06-24 15:02:28.939 +05:30 [INF] HTTP GET /notificationHub responded 101 in 4338.8808 ms
+2026-06-24 15:02:28.940 +05:30 [INF] HTTP GET /notificationHub responded 101 in 4723.8096 ms
+2026-06-24 15:02:28.989 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 53.7079 ms
+2026-06-24 15:02:29.079 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 4897.6794 ms
+2026-06-24 15:02:29.092 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 0.4909 ms
+2026-06-24 15:02:29.139 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 0.6173 ms
+2026-06-24 15:02:37.919 +05:30 [INF] HTTP GET /Login responded 200 in 99.6186 ms
+2026-06-24 15:02:38.023 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 304 in 7.0991 ms
+2026-06-24 15:02:38.023 +05:30 [INF] HTTP GET /css/site.css responded 304 in 7.1005 ms
+2026-06-24 15:02:38.023 +05:30 [INF] HTTP GET /js/site.js responded 304 in 0.2489 ms
+2026-06-24 15:02:38.225 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 2.5612 ms
+2026-06-24 15:02:38.287 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 11.7408 ms
+2026-06-24 15:02:40.192 +05:30 [INF] HTTP POST /api/login responded 302 in 235.7048 ms
+2026-06-24 15:02:40.494 +05:30 [INF] HTTP GET /dashboard responded 200 in 290.8929 ms
+2026-06-24 15:02:40.503 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 3.9569 ms
+2026-06-24 15:02:40.513 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 2202.9136 ms
+2026-06-24 15:02:40.649 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 2.5771 ms
+2026-06-24 15:02:40.661 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 1.0335 ms
+2026-06-24 15:02:41.378 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.3630 ms
+2026-06-24 15:02:45.244 +05:30 [INF] HTTP POST /Logout responded 302 in 4.2157 ms
+2026-06-24 15:02:45.268 +05:30 [INF] HTTP GET /Login responded 200 in 8.0255 ms
+2026-06-24 15:02:45.286 +05:30 [INF] HTTP GET /notificationHub responded 101 in 3892.0274 ms
+2026-06-24 15:02:45.288 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 4612.8248 ms
+2026-06-24 15:02:45.294 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 17.7413 ms
+2026-06-24 15:02:45.347 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 0.2203 ms
+2026-06-24 15:02:45.371 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 0.2486 ms
+2026-06-24 15:02:54.604 +05:30 [INF] HTTP POST /api/login responded 302 in 311.7756 ms
+2026-06-24 15:02:55.032 +05:30 [INF] HTTP GET /dashboard responded 200 in 400.0522 ms
+2026-06-24 15:02:55.079 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 9.7332 ms
+2026-06-24 15:02:55.108 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 9730.2631 ms
+2026-06-24 15:02:55.402 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 4.1289 ms
+2026-06-24 15:02:55.484 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 12.5221 ms
+2026-06-24 15:02:56.742 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 1.3399 ms
+2026-06-24 15:02:59.368 +05:30 [INF] HTTP POST /Logout responded 302 in 28.2775 ms
+2026-06-24 15:02:59.451 +05:30 [INF] HTTP GET /Login responded 200 in 59.2656 ms
+2026-06-24 15:02:59.632 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 4070.8405 ms
+2026-06-24 15:02:59.651 +05:30 [INF] HTTP GET /notificationHub responded 101 in 2865.3721 ms
+2026-06-24 15:02:59.656 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 7.9221 ms
+2026-06-24 15:02:59.856 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 0.1587 ms
+2026-06-24 15:02:59.902 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 0.4672 ms

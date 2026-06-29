@@ -1,0 +1,646 @@
+2026-06-16 13:25:36.853 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 14.6266 ms
+2026-06-16 13:25:37.134 +05:30 [INF] HTTP GET / responded 200 in 850.0885 ms
+2026-06-16 13:25:37.177 +05:30 [INF] HTTP GET /notificationHub responded 101 in 238.5400 ms
+2026-06-16 13:25:37.375 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 7.2641 ms
+2026-06-16 13:25:37.412 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 21.1029 ms
+2026-06-16 13:25:37.621 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.5774 ms
+2026-06-16 13:25:37.845 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.1736 ms
+2026-06-16 13:25:37.865 +05:30 [INF] HTTP GET /dashboard responded 200 in 207.0589 ms
+2026-06-16 13:25:37.885 +05:30 [INF] HTTP GET /notificationHub responded 101 in 30.7398 ms
+2026-06-16 13:25:37.944 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 519.1378 ms
+2026-06-16 13:25:37.960 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 0.7851 ms
+2026-06-16 13:25:37.961 +05:30 [INF] HTTP GET /notificationHub responded 101 in 326.3129 ms
+2026-06-16 13:25:37.974 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 2.7631 ms
+2026-06-16 13:25:37.974 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 93.5451 ms
+2026-06-16 13:25:38.039 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 1.5987 ms
+2026-06-16 13:25:38.509 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.5338 ms
+2026-06-16 13:25:46.767 +05:30 [INF] HTTP GET / responded 302 in 16.7999 ms
+2026-06-16 13:25:46.795 +05:30 [INF] HTTP GET /Login responded 200 in 21.2408 ms
+2026-06-16 13:25:46.875 +05:30 [INF] HTTP GET /css/site.css responded 200 in 20.0064 ms
+2026-06-16 13:25:46.876 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 200 in 20.1030 ms
+2026-06-16 13:25:46.976 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 0.2090 ms
+2026-06-16 13:25:46.993 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 0.3560 ms
+2026-06-16 13:25:49.376 +05:30 [INF] HTTP POST /api/login responded 302 in 112.6370 ms
+2026-06-16 13:25:49.400 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.1654 ms
+2026-06-16 13:25:49.410 +05:30 [INF] HTTP GET / responded 200 in 26.3694 ms
+2026-06-16 13:25:49.411 +05:30 [INF] HTTP GET /notificationHub responded 101 in 4.5278 ms
+2026-06-16 13:25:49.418 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 1.5058 ms
+2026-06-16 13:25:49.423 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 2411.2992 ms
+2026-06-16 13:25:49.440 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 304 in 0.5796 ms
+2026-06-16 13:25:49.469 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 0.4507 ms
+2026-06-16 13:25:49.484 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 0.6094 ms
+2026-06-16 13:25:49.513 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.2962 ms
+2026-06-16 13:25:49.539 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.2914 ms
+2026-06-16 13:25:49.549 +05:30 [INF] HTTP GET /dashboard responded 200 in 34.8669 ms
+2026-06-16 13:25:49.552 +05:30 [INF] HTTP GET /notificationHub responded 101 in 5.0591 ms
+2026-06-16 13:25:49.558 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 67.7157 ms
+2026-06-16 13:25:49.559 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 3.8691 ms
+2026-06-16 13:25:49.558 +05:30 [INF] HTTP GET /notificationHub responded 101 in 35.5372 ms
+2026-06-16 13:25:49.612 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 0.6551 ms
+2026-06-16 13:25:49.630 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 0.7192 ms
+2026-06-16 13:25:49.676 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.2999 ms
+2026-06-16 13:25:50.065 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.2163 ms
+2026-06-16 13:25:54.267 +05:30 [INF] HTTP GET /notificationHub responded 101 in 15740.4621 ms
+2026-06-16 13:26:16.047 +05:30 [INF] HTTP GET /notificationHub responded 101 in 25972.7006 ms
+2026-06-16 13:26:38.895 +05:30 [INF] HTTP GET /logout responded 302 in 7.5718 ms
+2026-06-16 13:26:38.906 +05:30 [INF] HTTP GET /Login responded 200 in 3.0929 ms
+2026-06-16 13:26:38.945 +05:30 [INF] HTTP GET /notificationHub responded 101 in 49256.2077 ms
+2026-06-16 13:26:38.945 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 49308.5125 ms
+2026-06-16 13:26:38.951 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 40.7452 ms
+2026-06-16 13:26:38.951 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 304 in 4.8338 ms
+2026-06-16 13:26:39.006 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 0.6819 ms
+2026-06-16 13:26:39.027 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 0.4703 ms
+2026-06-16 13:26:40.660 +05:30 [INF] HTTP POST /api/login responded 302 in 63.1134 ms
+2026-06-16 13:26:40.687 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.1682 ms
+2026-06-16 13:26:40.697 +05:30 [INF] HTTP GET /dashboard responded 200 in 28.4382 ms
+2026-06-16 13:26:40.699 +05:30 [INF] HTTP GET /notificationHub responded 101 in 4.9083 ms
+2026-06-16 13:26:40.705 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 1.0112 ms
+2026-06-16 13:26:40.706 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 1676.8352 ms
+2026-06-16 13:26:40.756 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 1.4760 ms
+2026-06-16 13:26:40.777 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 1.7874 ms
+2026-06-16 13:26:40.850 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.2860 ms
+2026-06-16 13:26:41.212 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.1508 ms
+2026-06-16 13:55:12.506 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 22.4624 ms
+2026-06-16 13:55:12.771 +05:30 [INF] HTTP GET / responded 200 in 834.1268 ms
+2026-06-16 13:55:12.802 +05:30 [INF] HTTP GET /notificationHub responded 101 in 215.4059 ms
+2026-06-16 13:55:13.057 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 7.7954 ms
+2026-06-16 13:55:13.102 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 18.6003 ms
+2026-06-16 13:55:13.280 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.3091 ms
+2026-06-16 13:55:13.463 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.1831 ms
+2026-06-16 13:55:13.481 +05:30 [INF] HTTP GET /dashboard responded 200 in 168.5658 ms
+2026-06-16 13:55:13.485 +05:30 [INF] HTTP GET /notificationHub responded 101 in 13.6069 ms
+2026-06-16 13:55:13.504 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 396.5088 ms
+2026-06-16 13:55:13.512 +05:30 [INF] HTTP GET /notificationHub responded 101 in 220.4035 ms
+2026-06-16 13:55:13.520 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 32.7514 ms
+2026-06-16 13:55:13.581 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 1.1323 ms
+2026-06-16 13:55:13.589 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 0.5481 ms
+2026-06-16 13:55:13.785 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.3599 ms
+2026-06-16 13:55:14.162 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.4099 ms
+2026-06-16 13:55:15.379 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.2606 ms
+2026-06-16 13:55:15.393 +05:30 [INF] HTTP GET /dashboard responded 200 in 52.3145 ms
+2026-06-16 13:55:15.395 +05:30 [INF] HTTP GET /notificationHub responded 101 in 4.4102 ms
+2026-06-16 13:55:15.451 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 52.2285 ms
+2026-06-16 13:55:15.451 +05:30 [INF] HTTP GET /notificationHub responded 101 in 1655.6299 ms
+2026-06-16 13:55:15.451 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 1858.0584 ms
+2026-06-16 13:55:15.451 +05:30 [INF] HTTP GET /notificationHub responded 101 in 1271.4691 ms
+2026-06-16 13:55:15.534 +05:30 [INF] HTTP GET /images/user.png responded 200 in 21.4021 ms
+2026-06-16 13:55:15.534 +05:30 [INF] HTTP GET /js/site.js responded 200 in 20.2963 ms
+2026-06-16 13:55:15.534 +05:30 [INF] HTTP GET /Components/Layout/ReconnectModal.razor.js responded 200 in 51.1988 ms
+2026-06-16 13:55:15.534 +05:30 [INF] HTTP GET /app.css responded 200 in 52.4275 ms
+2026-06-16 13:55:15.534 +05:30 [INF] HTTP GET /js/gis.js responded 200 in 16.2925 ms
+2026-06-16 13:55:15.534 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 200 in 52.9690 ms
+2026-06-16 13:55:15.545 +05:30 [INF] HTTP GET /css/site.css responded 200 in 63.9639 ms
+2026-06-16 13:55:15.551 +05:30 [INF] HTTP GET /images/emblem.png responded 200 in 69.5857 ms
+2026-06-16 13:55:15.552 +05:30 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 70.6397 ms
+2026-06-16 13:55:15.552 +05:30 [INF] HTTP GET /_framework/blazor.web.js responded 200 in 36.0431 ms
+2026-06-16 13:55:15.555 +05:30 [INF] HTTP GET /images/idsp-logo.png responded 200 in 72.4677 ms
+2026-06-16 13:55:15.644 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 1.1572 ms
+2026-06-16 13:55:15.652 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 0.8462 ms
+2026-06-16 13:55:15.656 +05:30 [INF] HTTP GET /favicon.png responded 200 in 8.2422 ms
+2026-06-16 13:55:15.702 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.3786 ms
+2026-06-16 13:55:16.064 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.1838 ms
+2026-06-16 13:55:19.727 +05:30 [INF] HTTP GET /notificationHub responded 101 in 3649.5124 ms
+2026-06-16 13:55:26.856 +05:30 [ERR] Failed executing DbCommand (14ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?', @p2='?' (DbType = Int32), @p3='?' (DbType = Boolean), @p4='?' (DbType = Guid), @p5='?' (DbType = DateTime), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Notifications" ("CaseRecordId", "DiseaseName", "FacilityId", "IsChecked", "LabResultId", "Timestamp", "Type")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6)
+RETURNING "Id";
+2026-06-16 13:55:26.880 +05:30 [ERR] An exception occurred in the database while saving changes for context type 'Surveillance.Infrastructure.Data.AppDbContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Npgsql.PostgresException (0x80004005): 23505: duplicate key value violates unique constraint "IX_Notifications_CaseRecordId_Type"
+
+DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+  Exception data:
+    Severity: ERROR
+    SqlState: 23505
+    MessageText: duplicate key value violates unique constraint "IX_Notifications_CaseRecordId_Type"
+    Detail: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+    SchemaName: public
+    TableName: Notifications
+    ConstraintName: IX_Notifications_CaseRecordId_Type
+    File: D:\a\postgresql-packaging-foundation\postgresql-packaging-foundation\postgresql-13.23\src\backend\access\nbtree\nbtinsert.c
+    Line: 656
+    Routine: _bt_check_unique
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Npgsql.PostgresException (0x80004005): 23505: duplicate key value violates unique constraint "IX_Notifications_CaseRecordId_Type"
+
+DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+  Exception data:
+    Severity: ERROR
+    SqlState: 23505
+    MessageText: duplicate key value violates unique constraint "IX_Notifications_CaseRecordId_Type"
+    Detail: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+    SchemaName: public
+    TableName: Notifications
+    ConstraintName: IX_Notifications_CaseRecordId_Type
+    File: D:\a\postgresql-packaging-foundation\postgresql-packaging-foundation\postgresql-13.23\src\backend\access\nbtree\nbtinsert.c
+    Line: 656
+    Routine: _bt_check_unique
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+2026-06-16 13:55:49.114 +05:30 [ERR] Failed executing DbCommand (3ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?', @p2='?' (DbType = Int32), @p3='?' (DbType = Boolean), @p4='?' (DbType = Guid), @p5='?' (DbType = DateTime), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Notifications" ("CaseRecordId", "DiseaseName", "FacilityId", "IsChecked", "LabResultId", "Timestamp", "Type")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6)
+RETURNING "Id";
+2026-06-16 13:55:49.119 +05:30 [ERR] An exception occurred in the database while saving changes for context type 'Surveillance.Infrastructure.Data.AppDbContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Npgsql.PostgresException (0x80004005): 23505: duplicate key value violates unique constraint "IX_Notifications_CaseRecordId_Type"
+
+DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+  Exception data:
+    Severity: ERROR
+    SqlState: 23505
+    MessageText: duplicate key value violates unique constraint "IX_Notifications_CaseRecordId_Type"
+    Detail: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+    SchemaName: public
+    TableName: Notifications
+    ConstraintName: IX_Notifications_CaseRecordId_Type
+    File: D:\a\postgresql-packaging-foundation\postgresql-packaging-foundation\postgresql-13.23\src\backend\access\nbtree\nbtinsert.c
+    Line: 656
+    Routine: _bt_check_unique
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Npgsql.PostgresException (0x80004005): 23505: duplicate key value violates unique constraint "IX_Notifications_CaseRecordId_Type"
+
+DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+  Exception data:
+    Severity: ERROR
+    SqlState: 23505
+    MessageText: duplicate key value violates unique constraint "IX_Notifications_CaseRecordId_Type"
+    Detail: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+    SchemaName: public
+    TableName: Notifications
+    ConstraintName: IX_Notifications_CaseRecordId_Type
+    File: D:\a\postgresql-packaging-foundation\postgresql-packaging-foundation\postgresql-13.23\src\backend\access\nbtree\nbtinsert.c
+    Line: 656
+    Routine: _bt_check_unique
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+2026-06-16 13:55:52.506 +05:30 [ERR] Failed executing DbCommand (2ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?', @p2='?' (DbType = Int32), @p3='?' (DbType = Boolean), @p4='?' (DbType = Guid), @p5='?' (DbType = DateTime), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Notifications" ("CaseRecordId", "DiseaseName", "FacilityId", "IsChecked", "LabResultId", "Timestamp", "Type")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6)
+RETURNING "Id";
+2026-06-16 13:55:52.511 +05:30 [ERR] An exception occurred in the database while saving changes for context type 'Surveillance.Infrastructure.Data.AppDbContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Npgsql.PostgresException (0x80004005): 23505: duplicate key value violates unique constraint "IX_Notifications_CaseRecordId_Type"
+
+DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+  Exception data:
+    Severity: ERROR
+    SqlState: 23505
+    MessageText: duplicate key value violates unique constraint "IX_Notifications_CaseRecordId_Type"
+    Detail: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+    SchemaName: public
+    TableName: Notifications
+    ConstraintName: IX_Notifications_CaseRecordId_Type
+    File: D:\a\postgresql-packaging-foundation\postgresql-packaging-foundation\postgresql-13.23\src\backend\access\nbtree\nbtinsert.c
+    Line: 656
+    Routine: _bt_check_unique
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Npgsql.PostgresException (0x80004005): 23505: duplicate key value violates unique constraint "IX_Notifications_CaseRecordId_Type"
+
+DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+  Exception data:
+    Severity: ERROR
+    SqlState: 23505
+    MessageText: duplicate key value violates unique constraint "IX_Notifications_CaseRecordId_Type"
+    Detail: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+    SchemaName: public
+    TableName: Notifications
+    ConstraintName: IX_Notifications_CaseRecordId_Type
+    File: D:\a\postgresql-packaging-foundation\postgresql-packaging-foundation\postgresql-13.23\src\backend\access\nbtree\nbtinsert.c
+    Line: 656
+    Routine: _bt_check_unique
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+2026-06-16 13:56:15.257 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 16.3132 ms
+2026-06-16 13:56:15.529 +05:30 [INF] HTTP GET / responded 200 in 1022.2748 ms
+2026-06-16 13:56:15.555 +05:30 [INF] HTTP GET /notificationHub responded 101 in 209.9843 ms
+2026-06-16 13:56:15.621 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 304 in 9.5014 ms
+2026-06-16 13:56:15.621 +05:30 [INF] HTTP GET /css/site.css responded 304 in 9.5018 ms
+2026-06-16 13:56:15.768 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 8.8175 ms
+2026-06-16 13:56:15.994 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 1.9133 ms
+2026-06-16 13:56:16.346 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.2608 ms
+2026-06-16 13:56:16.373 +05:30 [INF] HTTP GET /dashboard responded 200 in 427.8732 ms
+2026-06-16 13:56:16.735 +05:30 [INF] HTTP GET /notificationHub responded 101 in 377.5071 ms
+2026-06-16 13:56:16.763 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.3303 ms
+2026-06-16 13:56:16.769 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 1.7086 ms
+2026-06-16 13:56:16.985 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 1.7060 ms
+2026-06-16 13:56:17.068 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 1.3798 ms
+2026-06-16 13:56:17.501 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.4007 ms
+2026-06-16 13:56:17.689 +05:30 [INF] HTTP GET /dashboard responded 200 in 861.0926 ms
+2026-06-16 13:56:17.710 +05:30 [INF] HTTP GET /notificationHub responded 101 in 651.9061 ms
+2026-06-16 13:56:17.756 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 1732.5570 ms
+2026-06-16 13:56:17.810 +05:30 [INF] HTTP GET /notificationHub responded 101 in 1030.0512 ms
+2026-06-16 13:56:17.826 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 5.2100 ms
+2026-06-16 13:56:17.845 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 131.6097 ms
+2026-06-16 13:56:17.864 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 0.8106 ms
+2026-06-16 13:56:18.078 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.2988 ms
+2026-06-16 13:56:18.523 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.2830 ms
+2026-06-16 13:56:29.954 +05:30 [INF] HTTP GET /notificationHub responded 101 in 11421.7318 ms
+2026-06-16 13:58:06.243 +05:30 [INF] HTTP GET /notificationHub responded 101 in 108547.1631 ms
+2026-06-16 14:31:35.159 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 18.4042 ms
+2026-06-16 14:31:35.459 +05:30 [INF] HTTP GET / responded 200 in 1122.5266 ms
+2026-06-16 14:31:35.496 +05:30 [INF] HTTP GET /notificationHub responded 101 in 235.5176 ms
+2026-06-16 14:31:35.566 +05:30 [INF] HTTP GET /css/site.css responded 304 in 6.7925 ms
+2026-06-16 14:31:35.585 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 200 in 26.1814 ms
+2026-06-16 14:31:35.780 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 8.5945 ms
+2026-06-16 14:31:35.836 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 23.8163 ms
+2026-06-16 14:31:36.047 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.3172 ms
+2026-06-16 14:31:36.298 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.3528 ms
+2026-06-16 14:31:36.318 +05:30 [INF] HTTP GET /dashboard responded 200 in 231.3352 ms
+2026-06-16 14:31:36.390 +05:30 [INF] HTTP GET /notificationHub responded 101 in 83.2729 ms
+2026-06-16 14:31:36.398 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 545.2000 ms
+2026-06-16 14:31:36.415 +05:30 [INF] HTTP GET /notificationHub responded 101 in 357.1904 ms
+2026-06-16 14:31:36.420 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 92.3257 ms
+2026-06-16 14:31:36.439 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 1.3851 ms
+2026-06-16 14:31:36.453 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 0.7313 ms
+2026-06-16 14:31:36.507 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.2206 ms
+2026-06-16 14:31:37.007 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.4470 ms
+2026-06-16 14:31:41.033 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.6661 ms
+2026-06-16 14:31:41.056 +05:30 [INF] HTTP GET / responded 200 in 79.6220 ms
+2026-06-16 14:31:41.087 +05:30 [INF] HTTP GET /notificationHub responded 101 in 35.7033 ms
+2026-06-16 14:31:41.135 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 200 in 3.9653 ms
+2026-06-16 14:31:41.253 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 0.6237 ms
+2026-06-16 14:31:41.280 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 0.5102 ms
+2026-06-16 14:31:41.312 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.2923 ms
+2026-06-16 14:31:41.359 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.2672 ms
+2026-06-16 14:31:41.452 +05:30 [INF] HTTP GET /dashboard responded 200 in 129.5917 ms
+2026-06-16 14:31:41.455 +05:30 [INF] HTTP GET /notificationHub responded 101 in 86.6605 ms
+2026-06-16 14:31:41.463 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 177.0239 ms
+2026-06-16 14:31:41.500 +05:30 [INF] HTTP GET /notificationHub responded 101 in 174.4927 ms
+2026-06-16 14:31:41.503 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 4.3482 ms
+2026-06-16 14:31:41.529 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 1.2208 ms
+2026-06-16 14:31:41.545 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 1.1418 ms
+2026-06-16 14:31:41.621 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.1628 ms
+2026-06-16 14:31:42.114 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.4311 ms
+2026-06-16 14:31:50.305 +05:30 [INF] HTTP GET /notificationHub responded 101 in 13262.8763 ms
+2026-06-16 14:32:03.798 +05:30 [INF] HTTP GET /notificationHub responded 101 in 21662.7205 ms
+2026-06-16 14:32:10.170 +05:30 [INF] HTTP GET /logout responded 302 in 52.6921 ms
+2026-06-16 14:32:10.605 +05:30 [INF] HTTP GET /Login responded 200 in 19.3592 ms
+2026-06-16 14:32:10.616 +05:30 [INF] HTTP GET /notificationHub responded 101 in 28978.9571 ms
+2026-06-16 14:32:10.619 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 5.9361 ms
+2026-06-16 14:32:10.618 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 29054.5697 ms
+2026-06-16 14:32:10.646 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 304 in 1.4210 ms
+2026-06-16 14:32:10.669 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 0.5590 ms
+2026-06-16 14:32:10.693 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 1.7528 ms
+2026-06-16 14:32:12.886 +05:30 [INF] HTTP POST /api/login responded 302 in 129.6124 ms
+2026-06-16 14:32:12.935 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.1565 ms
+2026-06-16 14:32:12.951 +05:30 [INF] HTTP GET /dashboard responded 200 in 55.4166 ms
+2026-06-16 14:32:12.953 +05:30 [INF] HTTP GET /notificationHub responded 101 in 4.8745 ms
+2026-06-16 14:32:12.961 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 1.6503 ms
+2026-06-16 14:32:12.962 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 2257.6579 ms
+2026-06-16 14:32:13.006 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 0.5556 ms
+2026-06-16 14:32:13.025 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 1.5809 ms
+2026-06-16 14:32:13.067 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.3518 ms
+2026-06-16 14:32:13.468 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.4234 ms
+2026-06-16 14:32:29.186 +05:30 [INF] HTTP GET /logout responded 302 in 1.8614 ms
+2026-06-16 14:32:29.200 +05:30 [INF] HTTP GET /Login responded 200 in 1.9313 ms
+2026-06-16 14:32:29.212 +05:30 [INF] HTTP GET /notificationHub responded 101 in 15731.3627 ms
+2026-06-16 14:32:29.217 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 9.2078 ms
+2026-06-16 14:32:29.218 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 16185.5385 ms
+2026-06-16 14:32:29.223 +05:30 [INF] HTTP GET /notificationHub responded 101 in 16124.7873 ms
+2026-06-16 14:32:29.246 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 304 in 0.6164 ms
+2026-06-16 14:32:29.277 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 0.2479 ms
+2026-06-16 14:32:29.295 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 0.3606 ms
+2026-06-16 14:32:32.000 +05:30 [INF] HTTP POST /api/login responded 302 in 56.5021 ms
+2026-06-16 14:32:32.028 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.1527 ms
+2026-06-16 14:32:32.038 +05:30 [INF] HTTP GET /dashboard responded 200 in 32.1732 ms
+2026-06-16 14:32:32.040 +05:30 [INF] HTTP GET /notificationHub responded 101 in 3.5523 ms
+2026-06-16 14:32:32.051 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 2.1411 ms
+2026-06-16 14:32:32.051 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 2752.1544 ms
+2026-06-16 14:32:32.092 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 0.7987 ms
+2026-06-16 14:32:32.113 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 0.8094 ms
+2026-06-16 14:32:32.164 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.3204 ms
+2026-06-16 14:32:32.547 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.7252 ms
+2026-06-16 14:32:50.321 +05:30 [INF] HTTP GET /logout responded 302 in 0.8327 ms
+2026-06-16 14:32:50.343 +05:30 [INF] HTTP GET /Login responded 200 in 10.0345 ms
+2026-06-16 14:32:50.354 +05:30 [INF] HTTP GET /notificationHub responded 101 in 18172.1949 ms
+2026-06-16 14:32:50.355 +05:30 [INF] HTTP GET /notificationHub responded 101 in 17791.6353 ms
+2026-06-16 14:32:50.358 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 4.8769 ms
+2026-06-16 14:32:50.364 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 18245.5222 ms
+2026-06-16 14:32:50.389 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 304 in 0.2099 ms
+2026-06-16 14:32:50.501 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 0.1259 ms
+2026-06-16 14:32:50.508 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 0.5700 ms
+2026-06-16 14:33:02.003 +05:30 [INF] HTTP POST /api/login responded 302 in 65.8425 ms
+2026-06-16 14:33:02.026 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.1527 ms
+2026-06-16 14:33:02.038 +05:30 [INF] HTTP GET /dashboard responded 200 in 27.0638 ms
+2026-06-16 14:33:02.039 +05:30 [INF] HTTP GET /notificationHub responded 101 in 4.2584 ms
+2026-06-16 14:33:02.046 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 1.6862 ms
+2026-06-16 14:33:02.047 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 11530.9667 ms
+2026-06-16 14:33:02.062 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 304 in 0.3086 ms
+2026-06-16 14:33:02.089 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 0.3503 ms
+2026-06-16 14:33:02.110 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 0.9550 ms
+2026-06-16 14:33:02.171 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.1444 ms
+2026-06-16 14:33:02.550 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.1826 ms
+2026-06-16 14:41:08.792 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 12.4267 ms
+2026-06-16 14:41:09.050 +05:30 [INF] HTTP GET / responded 200 in 855.3347 ms
+2026-06-16 14:41:09.074 +05:30 [INF] HTTP GET /notificationHub responded 101 in 190.1087 ms
+2026-06-16 14:41:09.138 +05:30 [INF] HTTP GET /css/site.css responded 304 in 9.0740 ms
+2026-06-16 14:41:09.161 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 200 in 31.7127 ms
+2026-06-16 14:41:09.355 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 6.3226 ms
+2026-06-16 14:41:09.406 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 18.3683 ms
+2026-06-16 14:41:09.609 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.2351 ms
+2026-06-16 14:41:09.814 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.2140 ms
+2026-06-16 14:41:09.833 +05:30 [INF] HTTP GET /dashboard responded 200 in 186.9841 ms
+2026-06-16 14:41:09.894 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 304 in 0.4079 ms
+2026-06-16 14:41:09.962 +05:30 [INF] HTTP GET /notificationHub responded 101 in 139.2646 ms
+2026-06-16 14:41:09.982 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 568.0765 ms
+2026-06-16 14:41:09.998 +05:30 [INF] HTTP GET /notificationHub responded 101 in 378.1437 ms
+2026-06-16 14:41:10.004 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 168.9840 ms
+2026-06-16 14:41:10.061 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 1.4341 ms
+2026-06-16 14:41:10.069 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 0.6927 ms
+2026-06-16 14:41:10.105 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.3036 ms
+2026-06-16 14:41:10.595 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.4640 ms
+2026-06-16 14:41:18.019 +05:30 [INF] HTTP GET /notificationHub responded 101 in 7414.2110 ms
+2026-06-16 14:41:27.664 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 4.6239 ms
+2026-06-16 14:41:27.889 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.4952 ms
+2026-06-16 14:41:28.053 +05:30 [INF] HTTP GET /dashboard responded 200 in 237.2439 ms
+2026-06-16 14:41:28.056 +05:30 [INF] HTTP GET /notificationHub responded 101 in 150.3642 ms
+2026-06-16 14:41:28.072 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 5.0691 ms
+2026-06-16 14:41:28.084 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 352.1902 ms
+2026-06-16 14:41:28.133 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 200 in 3.5067 ms
+2026-06-16 14:41:28.272 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 2.1647 ms
+2026-06-16 14:41:28.320 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 3.4418 ms
+2026-06-16 14:41:28.418 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.7156 ms
+2026-06-16 14:41:28.854 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.2757 ms
+2026-06-16 14:47:16.747 +05:30 [INF] HTTP GET /notificationHub responded 101 in 347872.7551 ms
+2026-06-16 14:48:05.256 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 6.1030 ms
+2026-06-16 14:48:07.530 +05:30 [INF] HTTP GET /notificationHub responded 101 in 2210.7190 ms
+2026-06-16 14:48:49.652 +05:30 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-06-16 14:49:00.273 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 1.7756 ms
+2026-06-16 14:49:03.905 +05:30 [INF] HTTP GET /notificationHub responded 101 in 3615.4809 ms
+2026-06-16 14:50:31.476 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 3.5006 ms
+2026-06-16 14:50:32.505 +05:30 [INF] HTTP GET /notificationHub responded 101 in 1010.9448 ms
+2026-06-16 14:50:59.536 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.7336 ms
+2026-06-16 14:51:55.481 +05:30 [INF] HTTP GET /notificationHub responded 101 in 55917.3887 ms
+2026-06-16 14:56:32.521 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 1.5683 ms
+2026-06-16 14:56:33.305 +05:30 [INF] HTTP GET /notificationHub responded 101 in 771.6528 ms
+2026-06-16 14:58:47.106 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 3.5213 ms
+2026-06-16 14:58:49.427 +05:30 [INF] HTTP GET /notificationHub responded 101 in 2292.4976 ms
+2026-06-16 15:07:45.301 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 9.2085 ms
+2026-06-16 15:07:47.109 +05:30 [INF] HTTP GET /notificationHub responded 101 in 1785.1796 ms
+2026-06-16 15:07:53.368 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.2479 ms
+2026-06-16 15:08:12.756 +05:30 [INF] HTTP GET /notificationHub responded 101 in 19373.4601 ms
+2026-06-16 15:08:19.407 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.4137 ms
+2026-06-16 15:08:20.801 +05:30 [INF] HTTP GET /notificationHub responded 101 in 1382.3588 ms
+2026-06-16 15:09:09.933 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.7040 ms
+2026-06-16 15:09:14.401 +05:30 [INF] HTTP GET /notificationHub responded 101 in 4454.6027 ms
+2026-06-16 15:11:11.281 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 5.3899 ms
+2026-06-16 15:11:25.125 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 1.1390 ms
+2026-06-16 15:11:26.604 +05:30 [INF] HTTP GET /notificationHub responded 101 in 1466.1673 ms
+2026-06-16 15:11:42.068 +05:30 [INF] HTTP GET /notificationHub responded 101 in 30757.3935 ms
+2026-06-16 15:11:42.179 +05:30 [INF] HTTP GET /data/bbsr_boundary.json responded 200 in 24.1011 ms
+2026-06-16 15:12:17.882 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 304 in 2.6918 ms
+2026-06-16 15:12:18.003 +05:30 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css.map responded 200 in 8.9458 ms
+2026-06-16 15:12:29.274 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 11371.4288 ms
+2026-06-16 15:12:29.474 +05:30 [INF] SignalR startup was cancelled during circuit navigation or disconnect.
+2026-06-16 15:14:42.652 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 1.8530 ms
+2026-06-16 15:14:42.685 +05:30 [INF] HTTP GET /import-register responded 200 in 112.4257 ms
+2026-06-16 15:14:42.688 +05:30 [INF] HTTP GET /notificationHub responded 101 in 18.9088 ms
+2026-06-16 15:14:42.817 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 1994473.0264 ms
+2026-06-16 15:14:42.819 +05:30 [INF] HTTP GET /notificationHub responded 101 in 1994383.6326 ms
+2026-06-16 15:14:42.821 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 105.7181 ms
+2026-06-16 15:14:42.841 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 53.3263 ms
+2026-06-16 15:14:42.930 +05:30 [INF] SignalR startup was cancelled during circuit navigation or disconnect.
+2026-06-16 15:14:42.940 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 9.9316 ms
+2026-06-16 15:14:42.961 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 6.6759 ms
+2026-06-16 15:14:43.019 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.2988 ms
+2026-06-16 15:16:01.802 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.1257 ms
+2026-06-16 15:16:01.849 +05:30 [INF] HTTP GET /facility/24 responded 200 in 63.2336 ms
+2026-06-16 15:16:01.887 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 78917.9947 ms
+2026-06-16 15:16:01.932 +05:30 [INF] HTTP GET /notificationHub responded 101 in 122.3844 ms
+2026-06-16 15:16:01.933 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 304 in 45.9065 ms
+2026-06-16 15:16:01.934 +05:30 [INF] HTTP GET /notificationHub responded 101 in 78904.6144 ms
+2026-06-16 15:16:01.940 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 59.6894 ms
+2026-06-16 15:16:01.947 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 13.5953 ms
+2026-06-16 15:16:02.027 +05:30 [ERR] An exception occurred while iterating over the results of a query for context type 'Surveillance.Infrastructure.Data.AppDbContext'.
+System.ObjectDisposedException: Cannot access a disposed context instance. A common cause of this error is disposing a context instance that was resolved from dependency injection and then later trying to use the same context instance elsewhere in your application. This may occur if you are calling 'Dispose' on the context instance, or wrapping it in a using statement. If you are using dependency injection, you should let the dependency injection container take care of disposing context instances.
+Object name: 'AppDbContext'.
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.ObjectDisposedException: Cannot access a disposed context instance. A common cause of this error is disposing a context instance that was resolved from dependency injection and then later trying to use the same context instance elsewhere in your application. This may occur if you are calling 'Dispose' on the context instance, or wrapping it in a using statement. If you are using dependency injection, you should let the dependency injection container take care of disposing context instances.
+Object name: 'AppDbContext'.
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+2026-06-16 15:18:12.417 +05:30 [INF] HTTP GET /notificationHub responded 101 in 2222296.8707 ms
+2026-06-16 15:18:12.431 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 2222357.4615 ms
+2026-06-16 15:18:12.442 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 3.0302 ms
+2026-06-16 15:18:12.490 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 8.8031 ms
+2026-06-16 15:18:12.507 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 129967.8401 ms
+2026-06-16 15:18:12.563 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.8087 ms
+2026-06-16 15:18:12.711 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 5.6480 ms
+2026-06-16 15:18:12.722 +05:30 [ERR] An exception occurred while iterating over the results of a query for context type 'Surveillance.Infrastructure.Data.AppDbContext'.
+System.InvalidOperationException: A second operation was started on this context instance before a previous operation completed. This is usually caused by different threads concurrently using the same instance of DbContext. For more information on how to avoid threading issues with DbContext, see https://go.microsoft.com/fwlink/?linkid=2097913.
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.InvalidOperationException: A second operation was started on this context instance before a previous operation completed. This is usually caused by different threads concurrently using the same instance of DbContext. For more information on how to avoid threading issues with DbContext, see https://go.microsoft.com/fwlink/?linkid=2097913.
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+2026-06-16 15:18:12.722 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 241.4339 ms
+2026-06-16 15:18:21.214 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.2476 ms
+2026-06-16 15:18:21.239 +05:30 [INF] HTTP GET /facility/24 responded 200 in 8729.9658 ms
+2026-06-16 15:18:21.239 +05:30 [INF] HTTP GET /dashboard responded 200 in 8741.3925 ms
+2026-06-16 15:18:21.241 +05:30 [INF] HTTP GET /notificationHub responded 101 in 8522.0715 ms
+2026-06-16 15:18:21.241 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.1681 ms
+2026-06-16 15:18:21.278 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.2924 ms
+2026-06-16 15:18:21.286 +05:30 [INF] HTTP GET /notificationHub responded 101 in 53.7659 ms
+2026-06-16 15:18:21.279 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.9805 ms
+2026-06-16 15:18:21.303 +05:30 [INF] HTTP GET /import-register responded 200 in 8805.0754 ms
+2026-06-16 15:18:21.306 +05:30 [INF] HTTP GET /notificationHub responded 101 in 5.5824 ms
+2026-06-16 15:18:21.312 +05:30 [INF] HTTP GET /dashboard responded 200 in 8809.7711 ms
+2026-06-16 15:18:21.314 +05:30 [INF] HTTP GET /notificationHub responded 101 in 8.7970 ms
+2026-06-16 15:18:21.323 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: A second operation was started on this context instance before a previous operation completed. This is usually caused by different threads concurrently using the same instance of DbContext. For more information on how to avoid threading issues with DbContext, see https://go.microsoft.com/fwlink/?linkid=2097913.
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at UPHC.SurveillanceDashboard.Components.Pages.PatientEntry.OnInitializedAsync() in C:\Users\Prameela\Desktop\Project\12-06-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Presentation\Components\Pages\PatientEntry.razor:line 580
+   at Microsoft.AspNetCore.Components.ComponentBase.RunInitAndSetParametersAsync()
+   at Microsoft.AspNetCore.Components.RenderTree.Renderer.GetErrorHandledTask(Task taskToHandle, ComponentState owningComponentState)
+   at Microsoft.AspNetCore.Components.RenderTree.Renderer.GetErrorHandledTask(Task taskToHandle, ComponentState owningComponentState)
+   at Microsoft.AspNetCore.Components.Endpoints.EndpointHtmlRenderer.<WaitForNonStreamingPendingTasks>g__Execute|58_0()
+   at Microsoft.AspNetCore.Components.Endpoints.EndpointHtmlRenderer.WaitForResultReady(Boolean waitForQuiescence, PrerenderedComponentHtmlContent result)
+   at Microsoft.AspNetCore.Components.Endpoints.EndpointHtmlRenderer.RenderEndpointComponent(HttpContext httpContext, Type rootComponentType, ParameterView parameters, Boolean waitForQuiescence)
+   at Microsoft.AspNetCore.Components.Endpoints.RazorComponentEndpointInvoker.RenderComponentCore(HttpContext context)
+   at Microsoft.AspNetCore.Components.Endpoints.RazorComponentEndpointInvoker.RenderComponentCore(HttpContext context)
+   at Microsoft.AspNetCore.Components.Rendering.RendererSynchronizationContext.<>c.<<InvokeAsync>b__10_0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Builder.ServerRazorComponentsEndpointConventionBuilderExtensions.<>c__DisplayClass1_1.<<AddInteractiveServerRenderMode>b__1>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-06-16 15:18:21.359 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.1309 ms
+2026-06-16 15:18:22.263 +05:30 [ERR] HTTP GET /patiententry responded 500 in 9693.1477 ms
+2026-06-16 15:18:22.265 +05:30 [INF] HTTP GET /notificationHub responded 101 in 967.7156 ms
+2026-06-16 15:18:22.575 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.1513 ms
+2026-06-16 15:18:26.413 +05:30 [INF] HTTP GET /notificationHub responded 101 in 3830.3567 ms
+2026-06-16 15:18:35.201 +05:30 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-06-16 15:55:58.920 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 17.3704 ms
+2026-06-16 15:55:59.147 +05:30 [INF] HTTP GET / responded 200 in 1002.5416 ms
+2026-06-16 15:55:59.172 +05:30 [INF] HTTP GET /notificationHub responded 101 in 172.1069 ms
+2026-06-16 15:55:59.253 +05:30 [INF] HTTP GET /css/site.css responded 304 in 12.0181 ms
+2026-06-16 15:55:59.270 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 200 in 29.1164 ms
+2026-06-16 15:55:59.448 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 6.2314 ms
+2026-06-16 15:55:59.536 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 19.8483 ms
+2026-06-16 15:55:59.875 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.3542 ms
+2026-06-16 15:56:00.066 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.1986 ms
+2026-06-16 15:56:00.100 +05:30 [INF] HTTP GET /dashboard responded 200 in 187.3443 ms
+2026-06-16 15:56:00.103 +05:30 [INF] HTTP GET /notificationHub responded 101 in 27.3149 ms
+2026-06-16 15:56:00.130 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 493.3346 ms
+2026-06-16 15:56:00.138 +05:30 [INF] HTTP GET /notificationHub responded 101 in 247.4484 ms
+2026-06-16 15:56:00.142 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 304 in 0.8732 ms
+2026-06-16 15:56:00.145 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 35.6138 ms
+2026-06-16 15:56:00.213 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 1.0740 ms
+2026-06-16 15:56:00.223 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 1.7049 ms
+2026-06-16 15:56:00.275 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.3585 ms
+2026-06-16 15:56:00.711 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.4574 ms
+2026-06-16 15:56:10.298 +05:30 [INF] HTTP GET /notificationHub responded 101 in 9572.9851 ms
+2026-06-16 15:56:13.049 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 1.1187 ms
+2026-06-16 15:56:17.906 +05:30 [INF] HTTP GET /notificationHub responded 101 in 4843.5300 ms
+2026-06-16 16:07:47.195 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 13.6525 ms
+2026-06-16 16:07:47.418 +05:30 [INF] HTTP GET / responded 200 in 642.2258 ms
+2026-06-16 16:07:47.440 +05:30 [INF] HTTP GET /notificationHub responded 101 in 177.6419 ms
+2026-06-16 16:07:47.515 +05:30 [INF] HTTP GET /UPHC.SurveillanceDashboard.styles.css responded 304 in 7.2669 ms
+2026-06-16 16:07:47.715 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 12.7965 ms
+2026-06-16 16:07:47.756 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 23.4464 ms
+2026-06-16 16:07:48.018 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.3396 ms
+2026-06-16 16:07:48.428 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.2420 ms
+2026-06-16 16:07:48.470 +05:30 [INF] HTTP GET /dashboard responded 200 in 218.5506 ms
+2026-06-16 16:07:48.473 +05:30 [INF] HTTP GET /notificationHub responded 101 in 33.3144 ms
+2026-06-16 16:07:48.532 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 768.4615 ms
+2026-06-16 16:07:48.553 +05:30 [INF] HTTP GET /notificationHub responded 101 in 334.2094 ms
+2026-06-16 16:07:48.555 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 38.8603 ms
+2026-06-16 16:07:48.592 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 3.8750 ms
+2026-06-16 16:07:48.601 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 1.4431 ms
+2026-06-16 16:07:48.657 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.4694 ms
+2026-06-16 16:07:49.094 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.6001 ms
+2026-06-16 16:07:52.861 +05:30 [INF] HTTP GET /notificationHub responded 101 in 3748.7119 ms
+2026-06-16 16:07:55.559 +05:30 [INF] HTTP GET /uphc-list responded 404 in 28.3504 ms
+2026-06-16 16:07:55.597 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 6986.3326 ms
+2026-06-16 16:07:55.605 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 40.1437 ms
+2026-06-16 16:07:55.603 +05:30 [INF] HTTP GET /notificationHub responded 101 in 6928.1126 ms
+2026-06-16 16:07:55.608 +05:30 [INF] HTTP GET /_blazor/initializers responded 200 in 0.6953 ms
+2026-06-16 16:07:55.615 +05:30 [INF] HTTP POST /_blazor/negotiate responded 200 in 0.6587 ms
+2026-06-16 16:07:55.677 +05:30 [INF] SignalR startup was cancelled during circuit navigation or disconnect.
+2026-06-16 16:07:55.693 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.2238 ms
+2026-06-16 16:07:58.246 +05:30 [INF] HTTP GET /notificationHub responded 101 in 2541.8910 ms
+2026-06-16 16:07:58.274 +05:30 [INF] HTTP POST /notificationHub/negotiate responded 200 in 0.2407 ms
+2026-06-16 16:08:01.202 +05:30 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-06-16 16:11:56.099 +05:30 [INF] HTTP CONNECT /_blazor responded 200 in 240477.8136 ms
+2026-06-16 16:11:56.312 +05:30 [INF] HTTP GET /notificationHub responded 101 in 238030.5736 ms
+2026-06-16 16:11:56.348 +05:30 [INF] HTTP POST /_blazor/disconnect responded 200 in 123.9912 ms
